@@ -1,5 +1,5 @@
 {
-  "enabled": true,
+  "enabled": false,
   "availability_check": true,
   "primary_ping_check": true,
   "secondary_ping_check": true,
